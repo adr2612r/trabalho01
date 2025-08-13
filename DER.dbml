@@ -1,0 +1,9 @@
+
+Table Autor {
+  id int [pk, increment]
+  nome varchar(100)
+}
+Table Categoria {
+  id int [pk, increment]
+  nome varchar(50)
+}
